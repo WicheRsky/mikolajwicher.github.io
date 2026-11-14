@@ -1,7 +1,7 @@
 ![Website](https://img.shields.io/badge/Project-Personal%20Website-blue)
-![Frontend](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS%20%2F%20JS-orange)
+![Frontend](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS%20%2F%20JavaScript-orange)
 ![Status](https://img.shields.io/badge/Status-Active-green)
-![Focus](https://img.shields.io/badge/Focus-QA%20Portfolio-purple)
+![Focus](https://img.shields.io/badge/Focus-IT%20%26%20QA-purple)
 
 # Portfolio Website
 
