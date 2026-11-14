@@ -5,14 +5,13 @@
 
 # Portfolio Website
 
-This is my personal portfolio website, designed and developed to present my skills, experience, and projects.
+My personal portfolio website showcasing my IT experience, projects and QA-related work.
 
-## About the project
+## Live Website
 
-The website was built using HTML, CSS, and JavaScript.  
-Its purpose is to showcase my technical background and provide a central place for my work and contact information.
+### https://mikolajwicher.com
 
-## Technologies
+## Tech Stack
 
 - HTML5
 - CSS3
@@ -20,19 +19,13 @@ Its purpose is to showcase my technical background and provide a central place f
 
 ## Features
 
-- Responsive design
-- Smooth scrolling navigation
-- Project showcase section
-- Contact section with external links
+- Responsive layout
+- Project showcase
+- Separate sections for programming and game development
+- CV access
+- QA documentation and project notes
+- Contact links
 
-## Purpose
+## Repository
 
-This project serves as a base for further development and will be continuously updated with new projects, especially in the area of QA and software testing.
-
-https://mikolajwicher.com
--------------------------
-
-## Author
-
-Mikołaj Wicher  
-IT Specialist | Aspiring QA Tester
+The website is continuously updated as I develop new projects and expand my technical skills.
